@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 5 Best New Movies</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#0a0f1c;
+    color:white;
+}
+
+h1{
+    text-align:center;
+    padding:30px;
+    color:#1f4fff;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:25px;
+    padding:30px;
+}
+
+.movie{
+    background-color:#111827;
+    padding:15px;
+    border-radius:10px;
+    border:2px solid #1f4fff;
+    transition:0.3s;
+}
+
+.movie:hover{
+    transform:scale(1.03);
+    box-shadow:0 5px 20px rgba(31,79,255,0.5);
+}
+
+.movie img{
+    width:100%;
+    border-radius:8px;
+}
+
+.movie h2{
+    font-size:18px;
+    margin:10px 0;
+    color:#1f4fff;
+}
+
+.movie a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin:5px 0;
+    font-size:14px;
+}
+
+.movie a:hover{
+    color:#1f4fff;
+}
+
+.youtube{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.youtube img{
+    width:20px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+@media (max-width:900px){
+    .container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width:600px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<h1>The 5 Best New Movies</h1>
+
+<div class="container">
+
+<!-- 1 -->
+<div class="movie">
+    <h2>1. Deva</h2>
+    <img src="Deva Image.jpg" alt="Deva Poster">
+
+    <a href="https://bit.ly/3OZx1ym" target="_blank">
+       Netflix:  https://bit.ly/3OZx1ym
+    </a>
+
+    <a href="https://www.imdb.com/title/tt27852049/" target="_blank">
+       IMDb: https://www.imdb.com/title/tt27852049/
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=OaP0mzcvPNs" target="_blank" class="youtube">
+        <img src="Youtube.png" alt="YouTube Logo">
+        Deva Full Movie || Shahid Kapoor || Pooja Hegde || Pavail Gulati 
+    </a>
+</div>
+
+   <!-- 2 -->
+<div class="movie">
+    <h2>2. Wish You Were Here</h2>
+    <img src="Wish You Were Here Image.jpg" alt="Wish You Were Here Poster">
+
+    <a href="https://www.lionsgate.com/movies/wish-you-were-here" target="_blank">
+        LionsGate: https://www.lionsgate.com/movies/wish-you-were-here
+    </a>
+
+    <a href="https://www.imdb.com/title/tt14893438/" target="_blank">
+        IMDb : https://www.imdb.com/title/tt14893438/
+    </a>
+
+
+    <a href="https://www.youtube.com/watch?v=pr_nVsfoUm8" target="_blank" class="youtube">
+        <img src="Youtube.png" alt="YouTube Logo">
+        Wish You Were Here (2025) Official Trailer - A Julia Stiles Film
+    </a>
+</div>
+
+<!-- 3 -->
+<div class="movie">
+    <h2>3. RIP</h2>
+    <img src="RIP.jpg" alt="RIP Poster">
+
+    <a href="https://bit.ly/4rz6UN8" target="_blank">
+        Netflix : https://bit.ly/4rz6UN8
+    </a>
+
+    <a href="https://www.imdb.com/title/tt32642706/" target="_blank">
+        IMDb : https://www.imdb.com/title/tt32642706/
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=yeR5bcbRPak" target="_blank" class="youtube">
+        <img src="Youtube.png" alt="YouTube Logo">
+        The Rip | Official Trailer | Netflix
+    </a>
+</div>
+
+<!-- 4 -->
+<div class="movie">
+    <h2>4. Five Nights at Freddy's 2</h2>
+    <img src="Five Nights at Freddy's 2 Image.jpg" alt="FNAF 2 Poster">
+
+    <a href="https://www.imdb.com/title/tt30274401/" target="_blank">
+        IMDb : https://www.imdb.com/title/tt30274401/
+    </a>
+
+    <a href="https://www.justwatch.com/ph/movie/five-nights-at-freddys" target="_blank">
+        JustWatch : https://www.justwatch.com/ph/movie/five-nights-at-freddys
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=dSDpoobO6yM" target="_blank" class="youtube">
+        <img src="Youtube.png" alt="YouTube Logo">
+        Five Nights at Freddy's 2 | Official Trailer
+    </a>
+</div>
+
+<!-- 5 -->
+<div class="movie">
+    <h2>5. Oficina do Diabo</h2>
+    <img src="Oficina do Diabo Image.jpg" alt="Oficina do Diabo Poster">
+
+    <a href="https://www.imdb.com/title/tt28459771/" target="_blank">
+        IMDb Page : https://www.imdb.com/title/tt28459771/
+    </a>
+
+    <a href="https://www.justwatch.com/ph/movie/oficina-do-diabo" target="_blank">
+        JustWatch : https://www.justwatch.com/ph/movie/oficina-do-diabo
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=BzHOSCWogr4" target="_blank" class="youtube">
+        <img src="Youtube.png" alt="YouTube Logo">
+        OFICINA DO DIABO | A primeira ficção da Brasil
+    </a>
+</div>
+
+</div>
+
+</body>
+</html>
